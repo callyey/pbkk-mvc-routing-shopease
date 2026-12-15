@@ -6,7 +6,7 @@ Aplikasi dibangun menggunakan **CodeIgniter 4 (`v4.4.8`)** (kompatibel dengan PH
 
 ---
 
-## Tangkapan Layar
+## Dokumentasi
 
 ### 1. Halaman Utama / Landing Page (`/`)
 ![Beranda ShopEase](./docs/screenshots/shopease-beranda.png)
