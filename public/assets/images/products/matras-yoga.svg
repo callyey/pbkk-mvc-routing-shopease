@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Matras Yoga EcoGrip Anti-Slip 8mm">
+  <defs>
+    <linearGradient id="bg7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+    <linearGradient id="mat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg7)"/>
+  <circle cx="80" cy="65" r="56" fill="#a7f3d0" opacity="0.6"/>
+  <circle cx="322" cy="240" r="60" fill="#6ee7b7" opacity="0.45"/>
+  <ellipse cx="204" cy="232" rx="122" ry="13" fill="#065f46" opacity="0.16"/>
+  <!-- Unrolled Flat Portion -->
+  <polygon points="116,184 316,162 332,208 134,230" fill="#34d399"/>
+  <!-- Rolled Cylinder -->
+  <rect x="82" y="106" width="184" height="86" rx="43" transform="rotate(-12 174 149)" fill="url(#mat)"/>
+  <!-- Roll End Spiral -->
+  <ellipse cx="102" cy="166" rx="28" ry="42" transform="rotate(-12 102 166)" fill="#047857"/>
+  <ellipse cx="102" cy="166" rx="18" ry="27" transform="rotate(-12 102 166)" fill="none" stroke="#a7f3d0" stroke-width="5"/>
+  <ellipse cx="102" cy="166" rx="7" ry="11" transform="rotate(-12 102 166)" fill="#ecfdf5"/>
+  <!-- Carry Strap -->
+  <rect x="174" y="104" width="14" height="88" rx="4" transform="rotate(-12 181 148)" fill="#0f172a"/>
+</svg>
